@@ -1,0 +1,16 @@
+{
+  "com.jakeredden.apphound": {
+    "code": 4,
+    "name": "1.2.1",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h4-s2/app-hound.apk",
+    "sha256": "ad35645217bbb50ffc40ded674199b709da9797181f788f704f7576f074d0e9e",
+    "notes": "First version that arrives over the internet"
+  },
+  "com.jakeredden.houndstarter": {
+    "code": 2,
+    "name": "1.1",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h4-s2/hound-starter.apk",
+    "sha256": "d2ec5ac99ba3787f99f80b4b67803a7d89aa956ccd2975038b13b882dc56df1a",
+    "notes": "Updates App Hound and itself over the internet"
+  }
+}
