@@ -2,15 +2,15 @@
   "com.jakeredden.apphound": {
     "code": 5,
     "name": "1.3",
-    "apk": "https://github.com/OOFee/app-hound/releases/download/h5/app-hound.apk",
-    "sha256": "69516703885feac35f929cc40aab790cdfdaefa1bdf80bc0f5833a38b696ce0d",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h5-s4/app-hound.apk",
+    "sha256": "5e0d870de5585548926edaaffad884ecad52f8ebc8306ef14be2e142cf92117d",
     "notes": "New look like N3 Remap, a Settings button, and a fix for the helper check"
   },
   "com.jakeredden.houndstarter": {
-    "code": 2,
-    "name": "1.1",
-    "apk": "https://github.com/OOFee/app-hound/releases/download/h4-s2/hound-starter.apk",
-    "sha256": "d2ec5ac99ba3787f99f80b4b67803a7d89aa956ccd2975038b13b882dc56df1a",
-    "notes": "Updates App Hound and itself over the internet"
+    "code": 4,
+    "name": "1.3",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h5-s4/hound-starter.apk",
+    "sha256": "f75c174d1b9fb0dfce2d5e2221a7d83e510a2659059b4aaad843845cc4e88382",
+    "notes": "New look, the same as App Hound"
   }
 }
