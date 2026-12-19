@@ -1,16 +1,16 @@
 {
   "com.jakeredden.apphound": {
-    "code": 6,
-    "name": "1.4",
-    "apk": "https://github.com/OOFee/app-hound/releases/download/h6-s5/app-hound.apk",
-    "sha256": "a5e27d5c15b6b48084086a41c72510a5789931010d1a6357aedc3324f23c5999",
-    "notes": "App name now starts with a dot so our apps are easy to spot"
+    "code": 7,
+    "name": "1.5",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h7-s6/app-hound.apk",
+    "sha256": "e1b7901688a46669b93f354af8fa24a0392beddfc1d0a53d2f588536018af922",
+    "notes": "Name now starts with 'Me - '"
   },
   "com.jakeredden.houndstarter": {
-    "code": 5,
-    "name": "1.4",
-    "apk": "https://github.com/OOFee/app-hound/releases/download/h6-s5/hound-starter.apk",
-    "sha256": "5c9490b0a3b7dede61a46475fed472459301af18d5a975660835972ec5e2eedc",
-    "notes": "App name now starts with a dot so our apps are easy to spot"
+    "code": 6,
+    "name": "1.5",
+    "apk": "https://github.com/OOFee/app-hound/releases/download/h7-s6/hound-starter.apk",
+    "sha256": "222a1393b7de29c6ddc5a2a01d719c4ab6add53229141c8e0c7a55d8f758f2d3",
+    "notes": "Name now starts with 'Me - '"
   }
 }
